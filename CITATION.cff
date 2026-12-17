@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Layer number of 2D TMD flakes from optical microscope images"
+authors:
+  - family-names: "Meriç"
+    given-names: "Bilal Bera"
+    orcid: "https://orcid.org/0009-0003-5042-5883"
+  - family-names: "Erol"
+    given-names: "Ayşe"
+    orcid: "https://orcid.org/0000-0003-4196-1791"
+  - family-names: "Sarcan"
+    given-names: "Fahrettin"
+    orcid: "https://orcid.org/0000-0002-8860-4321"
+repository-code: "https://github.com/berameric/2d_material_layer_number_prediction"
+preferred-citation:
+  type: article
+  title: "A novel method to determine the layer number of 2D TMD materials based on optical microscopy and image processing"
+  authors:
+    - family-names: "Meriç"
+      given-names: "Bilal Bera"
+      orcid: "https://orcid.org/0009-0003-5042-5883"
+    - family-names: "Erol"
+      given-names: "Ayşe"
+      orcid: "https://orcid.org/0000-0003-4196-1791"
+    - family-names: "Sarcan"
+      given-names: "Fahrettin"
+      orcid: "https://orcid.org/0000-0002-8860-4321"
+  journal: "Physica Scripta"
+  volume: 100
+  issue: 7
+  start: "075909"
+  year: 2025
+  doi: "10.1088/1402-4896/addd74"
